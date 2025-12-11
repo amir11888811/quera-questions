@@ -12,3 +12,4 @@ Write a program that takes two numbers, a and b, as input and prints all the pri
 7\
 11\
 13
+## Link to Site: https://quera.org/problemset/293
