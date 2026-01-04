@@ -10,3 +10,37 @@ Output:\
 Samanu\
 Coin
 ## Link to Site:https://quera.org/problemset/28947
+---
+---
+## Oh nice, no one’s here!
+Mahdi, who is tired of coding, does not like his name to be used in questions that require programming. Some time ago, Mahdi realized that Pouyan (who is an overweight teenager) and two of his friends, without his knowledge, had written several problem statements for a contest on Quera and had used him as the main character of their stories. This does not fit Mahdi’s standards, so he is trying his best to change those problem statements.
+
+These three people — Pouyan and two of his friends — each go to Quera on several days of the week. At the beginning of the week, Mahdi asked them which days they would be at Quera. He wants to know on how many days of the week he can go to Quera when none of these people are there, so that he can freely modify the problem statements as he wishes. Now, Mahdi gives you the schedule of the days on which these three people go to Quera, and you must determine how many days in this week Mahdi can spend editing those problem statements.
+### Instruction
+The days of the week on which each of these people goes to Quera are given in the following format:\
+The description of the days for each of the three people is provided in two lines (so the input consists of 6 lines in total).\
+In the first line of each description, the number of days that the person goes to Quera during the week is given.\
+In the next line, the names of the days on which the person goes to Quera are listed.\
+It is guaranteed that the number given in the first line of each description is equal to the number of day names listed in the second line, and the name of a day of the week appears at most once in each description.\
+It is also guaranteed that each of these people goes to Quera on at least one day of the week.
+- The names of the days of the week are:\
+```Saturday```\
+```Sunday```\
+```Monday```\
+```Tuesday```\
+```Wednesday```\
+```Thursday```\
+```Friday```
+- The output consists of a single integer representing the number of days on which none of these three people — Pouyan and his two friends — go to Quera, and Mahdi can use those days to modify the problem statements.
+## Example
+- Input:\
+4\
+Saturday Sunday Monday Tuesday\
+1\
+Thursday\
+3\
+Sunday Tuesday Thursday
+- Output:\
+  2\
+  In this example, Mahdi can go and modify the problem statements on Wednesday and Friday.
+## Link to Site: https://quera.org/problemset/3538
